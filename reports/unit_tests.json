@@ -1,0 +1,108 @@
+{
+  "simulator": "pyvsim",
+  "init": "zero",
+  "results": [
+    {
+      "name": "tb_mac_unit",
+      "top": "tb_mac_unit",
+      "status": "PASS",
+      "detail": "TEST_RESULT: PASS tb_mac_unit (65796 checks)",
+      "exit_code": 0,
+      "wall_s": 0.7,
+      "log": "reports/logs/tb_mac_unit.log",
+      "covers": "exhaustive 8x8 signed products, operand isolation"
+    },
+    {
+      "name": "tb_accumulator",
+      "top": "tb_accumulator",
+      "status": "PASS",
+      "detail": "TEST_RESULT: PASS tb_accumulator (11775 checks)",
+      "exit_code": 0,
+      "wall_s": 0.37,
+      "log": "reports/logs/tb_accumulator.log",
+      "covers": "signed accumulation, overflow saturation, first/last, ce, reset"
+    },
+    {
+      "name": "tb_processing_element",
+      "top": "tb_processing_element",
+      "status": "PASS",
+      "detail": "TEST_RESULT: PASS tb_processing_element (6920 checks)",
+      "exit_code": 0,
+      "wall_s": 0.29,
+      "log": "reports/logs/tb_processing_element.log",
+      "covers": "PE forwarding, latency, back-to-back dot products, ce"
+    },
+    {
+      "name": "tb_systolic_array",
+      "top": "tb_systolic_array",
+      "status": "PASS",
+      "detail": "TEST_RESULT: PASS tb_systolic_array (1564 checks)",
+      "exit_code": 0,
+      "wall_s": 1.05,
+      "log": "reports/logs/tb_systolic_array.log",
+      "covers": "4x4 / 2x3 / 17-bit-acc arrays vs reference matmul, back-to-back tiles, saturation"
+    },
+    {
+      "name": "tb_activation_relu",
+      "top": "tb_activation_relu",
+      "status": "PASS",
+      "detail": "TEST_RESULT: PASS tb_activation_relu (6147 checks)",
+      "exit_code": 0,
+      "wall_s": 0.24,
+      "log": "reports/logs/tb_activation_relu.log",
+      "covers": "identity / ReLU / ReLU-clip over all inputs, zero points"
+    },
+    {
+      "name": "tb_quantization_unit",
+      "top": "tb_quantization_unit",
+      "status": "PASS",
+      "detail": "TEST_RESULT: PASS tb_quantization_unit (6006 checks)",
+      "exit_code": 0,
+      "wall_s": 0.38,
+      "log": "reports/logs/tb_quantization_unit.log",
+      "covers": "3000 Python bit-exact requant vectors, 2-cycle latency, ce bubbles"
+    },
+    {
+      "name": "tb_memory_buffers",
+      "top": "tb_memory_buffers",
+      "status": "PASS",
+      "detail": "TEST_RESULT: PASS tb_memory_buffers (817 checks)",
+      "exit_code": 0,
+      "wall_s": 0.25,
+      "log": "reports/logs/tb_memory_buffers.log",
+      "covers": "IFM/WGT/BIAS/OFM read/write, lanes, ownership switch, init files"
+    },
+    {
+      "name": "tb_address_generator",
+      "top": "tb_address_generator",
+      "status": "PASS",
+      "detail": "TEST_RESULT: PASS tb_address_generator (10196 checks)",
+      "exit_code": 0,
+      "wall_s": 0.33,
+      "log": "reports/logs/tb_address_generator.log",
+      "covers": "random tiles, strided addresses, stream flag alignment, issue interval, ce"
+    },
+    {
+      "name": "tb_accelerator_controller",
+      "top": "tb_accelerator_controller",
+      "status": "PASS",
+      "detail": "TEST_RESULT: PASS tb_accelerator_controller (222594 checks)",
+      "exit_code": 0,
+      "wall_s": 2.02,
+      "log": "reports/logs/tb_accelerator_controller.log",
+      "covers": "FSM transitions, tile order, serial mode, 13 invalid configs, start-busy"
+    },
+    {
+      "name": "tb_infrastructure",
+      "top": "tb_infrastructure",
+      "status": "PASS",
+      "detail": "TEST_RESULT: PASS tb_infrastructure (12891 checks)",
+      "exit_code": 0,
+      "wall_s": 0.64,
+      "log": "reports/logs/tb_infrastructure.log",
+      "covers": "reset controller, perf counter saturation, FIFO vs model, argmax ties"
+    }
+  ],
+  "passed": 10,
+  "failed": 0
+}

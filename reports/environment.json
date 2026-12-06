@@ -1,0 +1,125 @@
+{
+  "host": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.7",
+    "time": "2026-12-06 13:17:43 India Standard Time"
+  },
+  "checks": [
+    {
+      "tool": "python",
+      "version": "3.14.7",
+      "status": "PASS",
+      "role": "required (>= 3.8)"
+    },
+    {
+      "tool": "numpy",
+      "version": "2.5.5",
+      "status": "PASS",
+      "role": "required"
+    },
+    {
+      "tool": "sklearn",
+      "version": "1.9.1",
+      "status": "PASS",
+      "role": "required"
+    },
+    {
+      "tool": "matplotlib",
+      "version": "3.11.2",
+      "status": "PASS",
+      "role": "optional"
+    },
+    {
+      "tool": "cocotb",
+      "version": "-",
+      "status": "NOT AVAILABLE",
+      "role": "optional"
+    },
+    {
+      "tool": "pyvsim",
+      "version": "tools/pyvsim 1.0",
+      "status": "PASS",
+      "role": "required (project simulator, self-test)"
+    },
+    {
+      "tool": "iverilog",
+      "version": "Icarus Verilog version 12.0 (devel) (s20",
+      "status": "available",
+      "role": "optional: Icarus Verilog (alternative simulator)"
+    },
+    {
+      "tool": "verilator",
+      "version": "-",
+      "status": "NOT AVAILABLE",
+      "role": "optional: Verilator (alternative simulator / lint)"
+    },
+    {
+      "tool": "gtkwave",
+      "version": "GTKWave Analyzer v3.3.108 (w)1999-2020 B",
+      "status": "available",
+      "role": "optional: GTKWave (waveform viewer for build/power/*/activity.vcd)"
+    },
+    {
+      "tool": "yosys",
+      "version": "-",
+      "status": "NOT AVAILABLE",
+      "role": "optional: Yosys (open-source synthesis)"
+    },
+    {
+      "tool": "vivado",
+      "version": "-",
+      "status": "NOT AVAILABLE",
+      "role": "optional: AMD/Xilinx Vivado (FPGA implementation)"
+    },
+    {
+      "tool": "quartus_sh",
+      "version": "-",
+      "status": "NOT AVAILABLE",
+      "role": "optional: Intel Quartus (FPGA implementation)"
+    },
+    {
+      "tool": "mmdc",
+      "version": "-",
+      "status": "NOT AVAILABLE",
+      "role": "optional: Mermaid CLI (diagram rendering)"
+    }
+  ],
+  "tools": {
+    "iverilog": {
+      "path": "C:\\iverilog\\bin\\iverilog.EXE",
+      "version": "Icarus Verilog version 12.0 (devel) (s20150603-1110-g18392a46)"
+    },
+    "verilator": {
+      "path": null,
+      "version": null
+    },
+    "gtkwave": {
+      "path": "C:\\iverilog\\gtkwave\\bin\\gtkwave.EXE",
+      "version": "GTKWave Analyzer v3.3.108 (w)1999-2020 BSI"
+    },
+    "yosys": {
+      "path": null,
+      "version": null
+    },
+    "vivado": {
+      "path": null,
+      "version": null
+    },
+    "quartus_sh": {
+      "path": null,
+      "version": null
+    },
+    "mmdc": {
+      "path": null,
+      "version": null
+    }
+  },
+  "missing_files": [],
+  "missing_rtl_modules": [],
+  "flow": {
+    "simulator": "pyvsim",
+    "synthesis": null,
+    "fpga_tools": []
+  },
+  "status": "PASS"
+}

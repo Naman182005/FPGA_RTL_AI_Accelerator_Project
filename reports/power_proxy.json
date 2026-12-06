@@ -1,0 +1,133 @@
+{
+  "opiso_on": {
+    "status": "PASS",
+    "checksum": "1d76a191",
+    "result_rows": 384,
+    "signals_tracked": 358,
+    "phase_time_ns": {
+      "dense": 7790,
+      "sparse": 15400
+    },
+    "toggles": {
+      "dense": {
+        "other": 126495,
+        "pe_pipeline_regs": 419940,
+        "mult_operands": 98208,
+        "accumulator": 542649,
+        "input_skew_regs": 1170
+      },
+      "sparse": {
+        "other": 128190,
+        "pe_pipeline_regs": 429864,
+        "mult_operands": 103872,
+        "accumulator": 564694,
+        "input_skew_regs": 2016
+      }
+    },
+    "toggles_total": {
+      "dense": 1188462,
+      "sparse": 1228636
+    },
+    "log": "reports/logs/tb_activity_opiso_on.log"
+  },
+  "opiso_off": {
+    "status": "PASS",
+    "checksum": "1d76a191",
+    "result_rows": 384,
+    "signals_tracked": 358,
+    "phase_time_ns": {
+      "dense": 7790,
+      "sparse": 15400
+    },
+    "toggles": {
+      "dense": {
+        "other": 126495,
+        "pe_pipeline_regs": 419828,
+        "mult_operands": 98092,
+        "accumulator": 542571,
+        "input_skew_regs": 1170
+      },
+      "sparse": {
+        "other": 128190,
+        "pe_pipeline_regs": 424531,
+        "mult_operands": 97944,
+        "accumulator": 563200,
+        "input_skew_regs": 2016
+      }
+    },
+    "toggles_total": {
+      "dense": 1188156,
+      "sparse": 1215881
+    },
+    "log": "reports/logs/tb_activity_opiso_off.log"
+  },
+  "comparison": {
+    "dense": {
+      "accumulator": {
+        "on": 542649,
+        "off": 542571,
+        "change_pct": 0.014375998717218575
+      },
+      "input_skew_regs": {
+        "on": 1170,
+        "off": 1170,
+        "change_pct": 0.0
+      },
+      "mult_operands": {
+        "on": 98208,
+        "off": 98092,
+        "change_pct": 0.11825633079150186
+      },
+      "other": {
+        "on": 126495,
+        "off": 126495,
+        "change_pct": 0.0
+      },
+      "pe_pipeline_regs": {
+        "on": 419940,
+        "off": 419828,
+        "change_pct": 0.026677591775679563
+      },
+      "TOTAL": {
+        "on": 1188462,
+        "off": 1188156,
+        "change_pct": 0.025754193893731125
+      }
+    },
+    "sparse": {
+      "accumulator": {
+        "on": 564694,
+        "off": 563200,
+        "change_pct": 0.26526988636363635
+      },
+      "input_skew_regs": {
+        "on": 2016,
+        "off": 2016,
+        "change_pct": 0.0
+      },
+      "mult_operands": {
+        "on": 103872,
+        "off": 97944,
+        "change_pct": 6.052438127909826
+      },
+      "other": {
+        "on": 128190,
+        "off": 128190,
+        "change_pct": 0.0
+      },
+      "pe_pipeline_regs": {
+        "on": 429864,
+        "off": 424531,
+        "change_pct": 1.2562097938666434
+      },
+      "TOTAL": {
+        "on": 1228636,
+        "off": 1215881,
+        "change_pct": 1.0490335814113387
+      }
+    }
+  },
+  "results_identical": true,
+  "status": "PASS",
+  "note": "Bit-toggle counts from RTL simulation are a relative dynamic-power proxy only. They ignore capacitance, glitches, clock tree and static power. No power in watts is claimed."
+}

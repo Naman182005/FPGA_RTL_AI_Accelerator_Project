@@ -1,0 +1,11 @@
+stateDiagram-v2
+  [*] --> IDLE
+  IDLE --> CHECK: START (shadow-copy config)
+  CHECK --> IDLE: invalid config\nerr_evt, ERR_CODE 1..9
+  CHECK --> RUN: config valid\n(S = max(K, COLS, ROWS+argmax, SLOT_MIN))
+  RUN --> RUN: issue tile when AG ready,\nFIFO not full (serial: pipe empty)
+  RUN --> DRAIN: last tile issued
+  DRAIN --> DONE: AG, array, post-processor,\nFIFO all idle
+  DONE --> IDLE: done_evt (STATUS.DONE, irq)
+  RUN --> IDLE: soft reset
+  DRAIN --> IDLE: soft reset

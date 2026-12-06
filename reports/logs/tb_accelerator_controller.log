@@ -1,0 +1,18 @@
+$ C:\Users\naman\AppData\Local\Python\pythoncore-3.14-64\python.exe -m pyvsim -s tb_accelerator_controller -I C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\tb\common -I C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\data\generated C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\mac_unit.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\accumulator.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\processing_element.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\systolic_array.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\activation_relu.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\quantization_unit.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\argmax_unit.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\postprocess_unit.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\sdp_ram.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\input_buffer.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\weight_buffer.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\bias_buffer.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\output_buffer.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\address_generator.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\sync_fifo.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\accelerator_controller.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\performance_counter.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\reset_controller.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\axi_lite_slave.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\control_registers.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\accelerator_top.sv C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\tb/unit/tb_accelerator_controller.sv
+CHECK T2: 40 / 40 random layer configurations executed correctly
+CHECK T2b: slot-length corner cases (K=1+argmax, K=3, slot_min=9)
+CHECK invalid config K=0 -> ERR_CODE 1 ok
+CHECK invalid config M=0 -> ERR_CODE 1 ok
+CHECK invalid config NB=0 -> ERR_CODE 1 ok
+CHECK invalid config act mode 3 -> ERR_CODE 2 ok
+CHECK invalid config shift 48 -> ERR_CODE 3 ok
+CHECK invalid config IFM range -> ERR_CODE 4 ok
+CHECK invalid config WGT range -> ERR_CODE 5 ok
+CHECK invalid config BIAS range -> ERR_CODE 6 ok
+CHECK invalid config OUT range -> ERR_CODE 7 ok
+CHECK invalid config argmax with dst=IFM -> ERR_CODE 8 ok
+CHECK invalid config M=257 into OFM -> ERR_CODE 7 ok
+CHECK invalid config argmax overlaps output -> ERR_CODE 9 ok
+CHECK invalid config in-place IFM overlap -> ERR_CODE 9 ok
+TEST_RESULT: PASS tb_accelerator_controller (222594 checks)
+pyvsim: simulation ended at time 805576 (1.91s wall, errors=0, warnings=0)

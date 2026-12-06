@@ -1,0 +1,498 @@
+{
+  "yosys": {
+    "status": "NOT AVAILABLE",
+    "detail": "yosys not installed"
+  },
+  "vivado": {
+    "status": "NOT AVAILABLE",
+    "detail": "vivado not installed"
+  },
+  "quartus": {
+    "status": "NOT AVAILABLE",
+    "detail": "quartus_sh not installed"
+  },
+  "rtl_inventory": [
+    {
+      "array": "2x2",
+      "rows": 2,
+      "cols": 2,
+      "status": "PASS",
+      "register_bits": 2238,
+      "register_bits_scalar": 1764,
+      "register_bits_in_arrays": 474,
+      "ram_bits": 55296,
+      "int8_multipliers": 4,
+      "multipliers_total": 8,
+      "module_instances": {
+        "inv_r2c2": 1,
+        "accelerator_top": 1,
+        "reset_controller": 1,
+        "axi_lite_slave": 1,
+        "control_registers": 1,
+        "accelerator_controller": 1,
+        "address_generator": 1,
+        "input_buffer": 1,
+        "sdp_ram": 4,
+        "weight_buffer": 1,
+        "bias_buffer": 1,
+        "output_buffer": 1,
+        "systolic_array": 1,
+        "processing_element": 4,
+        "mac_unit": 4,
+        "accumulator": 4,
+        "sync_fifo": 1,
+        "postprocess_unit": 1,
+        "quantization_unit": 2,
+        "activation_relu": 2,
+        "argmax_unit": 1,
+        "performance_counter": 8
+      },
+      "xilinx7_estimate": {
+        "RAMB36": 1,
+        "RAMB18": 2,
+        "BRAM36_equivalent": 2.0,
+        "small_memories_bits_to_LUTRAM_or_FF": 2048,
+        "DSP48E1": 9,
+        "memories": [
+          {
+            "memory": "u_ifm",
+            "width": 16,
+            "depth": 2048,
+            "bits": 32768,
+            "mapping": "1 x RAMB36"
+          },
+          {
+            "memory": "u_wgt",
+            "width": 16,
+            "depth": 1024,
+            "bits": 16384,
+            "mapping": "1 x RAMB18"
+          },
+          {
+            "memory": "u_bias",
+            "width": 32,
+            "depth": 64,
+            "bits": 2048,
+            "mapping": "LUTRAM/FF (2048 bits)"
+          },
+          {
+            "memory": "u_ofm",
+            "width": 16,
+            "depth": 256,
+            "bits": 4096,
+            "mapping": "1 x RAMB18"
+          }
+        ],
+        "multipliers": [
+          {
+            "kind": "11x1 -> LUTs (narrow operand)",
+            "count": 1,
+            "dsp": 0
+          },
+          {
+            "kind": "16x16 -> DSP48E1",
+            "count": 1,
+            "dsp": 1
+          },
+          {
+            "kind": "32x17 -> 2 x DSP48E1 (cascade)",
+            "count": 2,
+            "dsp": 4
+          },
+          {
+            "kind": "8x8 -> DSP48E1",
+            "count": 4,
+            "dsp": 4
+          }
+        ],
+        "note": "Analytic estimate from the RTL inventory using 7-series primitive sizes. Not tool output; Vivado may map the 8x8 multipliers to LUTs instead of DSPs, merge RAMs, etc."
+      }
+    },
+    {
+      "array": "4x4",
+      "rows": 4,
+      "cols": 4,
+      "status": "PASS",
+      "register_bits": 3651,
+      "register_bits_scalar": 3065,
+      "register_bits_in_arrays": 586,
+      "ram_bits": 108544,
+      "int8_multipliers": 16,
+      "multipliers_total": 22,
+      "module_instances": {
+        "inv_r4c4": 1,
+        "accelerator_top": 1,
+        "reset_controller": 1,
+        "axi_lite_slave": 1,
+        "control_registers": 1,
+        "accelerator_controller": 1,
+        "address_generator": 1,
+        "input_buffer": 1,
+        "sdp_ram": 4,
+        "weight_buffer": 1,
+        "bias_buffer": 1,
+        "output_buffer": 1,
+        "systolic_array": 1,
+        "processing_element": 16,
+        "mac_unit": 16,
+        "accumulator": 16,
+        "sync_fifo": 1,
+        "postprocess_unit": 1,
+        "quantization_unit": 4,
+        "activation_relu": 4,
+        "argmax_unit": 1,
+        "performance_counter": 8
+      },
+      "xilinx7_estimate": {
+        "RAMB36": 3,
+        "RAMB18": 1,
+        "BRAM36_equivalent": 3.5,
+        "small_memories_bits_to_LUTRAM_or_FF": 2048,
+        "DSP48E1": 25,
+        "memories": [
+          {
+            "memory": "u_ifm",
+            "width": 32,
+            "depth": 2048,
+            "bits": 65536,
+            "mapping": "2 x RAMB36"
+          },
+          {
+            "memory": "u_wgt",
+            "width": 32,
+            "depth": 1024,
+            "bits": 32768,
+            "mapping": "1 x RAMB36"
+          },
+          {
+            "memory": "u_bias",
+            "width": 32,
+            "depth": 64,
+            "bits": 2048,
+            "mapping": "LUTRAM/FF (2048 bits)"
+          },
+          {
+            "memory": "u_ofm",
+            "width": 32,
+            "depth": 256,
+            "bits": 8192,
+            "mapping": "1 x RAMB18"
+          }
+        ],
+        "multipliers": [
+          {
+            "kind": "11x2 -> LUTs (narrow operand)",
+            "count": 1,
+            "dsp": 0
+          },
+          {
+            "kind": "16x16 -> DSP48E1",
+            "count": 1,
+            "dsp": 1
+          },
+          {
+            "kind": "32x17 -> 2 x DSP48E1 (cascade)",
+            "count": 4,
+            "dsp": 8
+          },
+          {
+            "kind": "8x8 -> DSP48E1",
+            "count": 16,
+            "dsp": 16
+          }
+        ],
+        "note": "Analytic estimate from the RTL inventory using 7-series primitive sizes. Not tool output; Vivado may map the 8x8 multipliers to LUTs instead of DSPs, merge RAMs, etc."
+      }
+    },
+    {
+      "array": "4x8",
+      "rows": 4,
+      "cols": 8,
+      "status": "PASS",
+      "register_bits": 5759,
+      "register_bits_scalar": 4933,
+      "register_bits_in_arrays": 826,
+      "ram_bits": 182272,
+      "int8_multipliers": 32,
+      "multipliers_total": 42,
+      "module_instances": {
+        "inv_r4c8": 1,
+        "accelerator_top": 1,
+        "reset_controller": 1,
+        "axi_lite_slave": 1,
+        "control_registers": 1,
+        "accelerator_controller": 1,
+        "address_generator": 1,
+        "input_buffer": 1,
+        "sdp_ram": 4,
+        "weight_buffer": 1,
+        "bias_buffer": 1,
+        "output_buffer": 1,
+        "systolic_array": 1,
+        "processing_element": 32,
+        "mac_unit": 32,
+        "accumulator": 32,
+        "sync_fifo": 1,
+        "postprocess_unit": 1,
+        "quantization_unit": 8,
+        "activation_relu": 8,
+        "argmax_unit": 1,
+        "performance_counter": 8
+      },
+      "xilinx7_estimate": {
+        "RAMB36": 6,
+        "RAMB18": 0,
+        "BRAM36_equivalent": 6.0,
+        "small_memories_bits_to_LUTRAM_or_FF": 2048,
+        "DSP48E1": 49,
+        "memories": [
+          {
+            "memory": "u_ifm",
+            "width": 64,
+            "depth": 2048,
+            "bits": 131072,
+            "mapping": "4 x RAMB36"
+          },
+          {
+            "memory": "u_wgt",
+            "width": 32,
+            "depth": 1024,
+            "bits": 32768,
+            "mapping": "1 x RAMB36"
+          },
+          {
+            "memory": "u_bias",
+            "width": 32,
+            "depth": 64,
+            "bits": 2048,
+            "mapping": "LUTRAM/FF (2048 bits)"
+          },
+          {
+            "memory": "u_ofm",
+            "width": 64,
+            "depth": 256,
+            "bits": 16384,
+            "mapping": "1 x RAMB36"
+          }
+        ],
+        "multipliers": [
+          {
+            "kind": "11x2 -> LUTs (narrow operand)",
+            "count": 1,
+            "dsp": 0
+          },
+          {
+            "kind": "16x16 -> DSP48E1",
+            "count": 1,
+            "dsp": 1
+          },
+          {
+            "kind": "32x17 -> 2 x DSP48E1 (cascade)",
+            "count": 8,
+            "dsp": 16
+          },
+          {
+            "kind": "8x8 -> DSP48E1",
+            "count": 32,
+            "dsp": 32
+          }
+        ],
+        "note": "Analytic estimate from the RTL inventory using 7-series primitive sizes. Not tool output; Vivado may map the 8x8 multipliers to LUTs instead of DSPs, merge RAMs, etc."
+      }
+    },
+    {
+      "array": "8x4",
+      "rows": 8,
+      "cols": 4,
+      "status": "PASS",
+      "register_bits": 5269,
+      "register_bits_scalar": 4507,
+      "register_bits_in_arrays": 762,
+      "ram_bits": 141312,
+      "int8_multipliers": 32,
+      "multipliers_total": 38,
+      "module_instances": {
+        "inv_r8c4": 1,
+        "accelerator_top": 1,
+        "reset_controller": 1,
+        "axi_lite_slave": 1,
+        "control_registers": 1,
+        "accelerator_controller": 1,
+        "address_generator": 1,
+        "input_buffer": 1,
+        "sdp_ram": 4,
+        "weight_buffer": 1,
+        "bias_buffer": 1,
+        "output_buffer": 1,
+        "systolic_array": 1,
+        "processing_element": 32,
+        "mac_unit": 32,
+        "accumulator": 32,
+        "sync_fifo": 1,
+        "postprocess_unit": 1,
+        "quantization_unit": 4,
+        "activation_relu": 4,
+        "argmax_unit": 1,
+        "performance_counter": 8
+      },
+      "xilinx7_estimate": {
+        "RAMB36": 4,
+        "RAMB18": 1,
+        "BRAM36_equivalent": 4.5,
+        "small_memories_bits_to_LUTRAM_or_FF": 2048,
+        "DSP48E1": 41,
+        "memories": [
+          {
+            "memory": "u_ifm",
+            "width": 32,
+            "depth": 2048,
+            "bits": 65536,
+            "mapping": "2 x RAMB36"
+          },
+          {
+            "memory": "u_wgt",
+            "width": 64,
+            "depth": 1024,
+            "bits": 65536,
+            "mapping": "2 x RAMB36"
+          },
+          {
+            "memory": "u_bias",
+            "width": 32,
+            "depth": 64,
+            "bits": 2048,
+            "mapping": "LUTRAM/FF (2048 bits)"
+          },
+          {
+            "memory": "u_ofm",
+            "width": 32,
+            "depth": 256,
+            "bits": 8192,
+            "mapping": "1 x RAMB18"
+          }
+        ],
+        "multipliers": [
+          {
+            "kind": "11x3 -> LUTs (narrow operand)",
+            "count": 1,
+            "dsp": 0
+          },
+          {
+            "kind": "16x16 -> DSP48E1",
+            "count": 1,
+            "dsp": 1
+          },
+          {
+            "kind": "32x17 -> 2 x DSP48E1 (cascade)",
+            "count": 4,
+            "dsp": 8
+          },
+          {
+            "kind": "8x8 -> DSP48E1",
+            "count": 32,
+            "dsp": 32
+          }
+        ],
+        "note": "Analytic estimate from the RTL inventory using 7-series primitive sizes. Not tool output; Vivado may map the 8x8 multipliers to LUTs instead of DSPs, merge RAMs, etc."
+      }
+    },
+    {
+      "array": "8x8",
+      "rows": 8,
+      "cols": 8,
+      "status": "PASS",
+      "register_bits": 8721,
+      "register_bits_scalar": 7719,
+      "register_bits_in_arrays": 1002,
+      "ram_bits": 215040,
+      "int8_multipliers": 64,
+      "multipliers_total": 74,
+      "module_instances": {
+        "inv_r8c8": 1,
+        "accelerator_top": 1,
+        "reset_controller": 1,
+        "axi_lite_slave": 1,
+        "control_registers": 1,
+        "accelerator_controller": 1,
+        "address_generator": 1,
+        "input_buffer": 1,
+        "sdp_ram": 4,
+        "weight_buffer": 1,
+        "bias_buffer": 1,
+        "output_buffer": 1,
+        "systolic_array": 1,
+        "processing_element": 64,
+        "mac_unit": 64,
+        "accumulator": 64,
+        "sync_fifo": 1,
+        "postprocess_unit": 1,
+        "quantization_unit": 8,
+        "activation_relu": 8,
+        "argmax_unit": 1,
+        "performance_counter": 8
+      },
+      "xilinx7_estimate": {
+        "RAMB36": 7,
+        "RAMB18": 0,
+        "BRAM36_equivalent": 7.0,
+        "small_memories_bits_to_LUTRAM_or_FF": 2048,
+        "DSP48E1": 81,
+        "memories": [
+          {
+            "memory": "u_ifm",
+            "width": 64,
+            "depth": 2048,
+            "bits": 131072,
+            "mapping": "4 x RAMB36"
+          },
+          {
+            "memory": "u_wgt",
+            "width": 64,
+            "depth": 1024,
+            "bits": 65536,
+            "mapping": "2 x RAMB36"
+          },
+          {
+            "memory": "u_bias",
+            "width": 32,
+            "depth": 64,
+            "bits": 2048,
+            "mapping": "LUTRAM/FF (2048 bits)"
+          },
+          {
+            "memory": "u_ofm",
+            "width": 64,
+            "depth": 256,
+            "bits": 16384,
+            "mapping": "1 x RAMB36"
+          }
+        ],
+        "multipliers": [
+          {
+            "kind": "11x3 -> LUTs (narrow operand)",
+            "count": 1,
+            "dsp": 0
+          },
+          {
+            "kind": "16x16 -> DSP48E1",
+            "count": 1,
+            "dsp": 1
+          },
+          {
+            "kind": "32x17 -> 2 x DSP48E1 (cascade)",
+            "count": 8,
+            "dsp": 16
+          },
+          {
+            "kind": "8x8 -> DSP48E1",
+            "count": 64,
+            "dsp": 64
+          }
+        ],
+        "note": "Analytic estimate from the RTL inventory using 7-series primitive sizes. Not tool output; Vivado may map the 8x8 multipliers to LUTs instead of DSPs, merge RAMs, etc."
+      }
+    }
+  ],
+  "status": "PASS",
+  "fpga_synthesis_available": false
+}

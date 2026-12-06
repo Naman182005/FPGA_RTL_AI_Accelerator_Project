@@ -1,0 +1,246 @@
+{
+  "flipflop_bits": 3065,
+  "flipflop_signals": 296,
+  "memory_bits_written_in_clocked_blocks": 109130,
+  "memories": [
+    {
+      "name": "accelerator_top.u_ifm.u_ram.mem",
+      "width": 32,
+      "depth": 2048
+    },
+    {
+      "name": "accelerator_top.u_wgt.u_ram.mem",
+      "width": 32,
+      "depth": 1024
+    },
+    {
+      "name": "accelerator_top.u_bias.u_ram.mem",
+      "width": 32,
+      "depth": 64
+    },
+    {
+      "name": "accelerator_top.u_ofm.u_ram.mem",
+      "width": 32,
+      "depth": 256
+    },
+    {
+      "name": "accelerator_top.u_array.g_rskew[1].g_delay.sk_a",
+      "width": 8,
+      "depth": 1
+    },
+    {
+      "name": "accelerator_top.u_array.g_rskew[2].g_delay.sk_a",
+      "width": 8,
+      "depth": 2
+    },
+    {
+      "name": "accelerator_top.u_array.g_rskew[3].g_delay.sk_a",
+      "width": 8,
+      "depth": 3
+    },
+    {
+      "name": "accelerator_top.u_array.g_cskew[1].g_delay.sk_b",
+      "width": 8,
+      "depth": 1
+    },
+    {
+      "name": "accelerator_top.u_array.g_cskew[2].g_delay.sk_b",
+      "width": 8,
+      "depth": 2
+    },
+    {
+      "name": "accelerator_top.u_array.g_cskew[3].g_delay.sk_b",
+      "width": 8,
+      "depth": 3
+    },
+    {
+      "name": "accelerator_top.u_desc_fifo.mem",
+      "width": 39,
+      "depth": 8
+    },
+    {
+      "name": "accelerator_top.u_post.md_o",
+      "width": 16,
+      "depth": 3
+    },
+    {
+      "name": "accelerator_top.u_post.md_addr",
+      "width": 11,
+      "depth": 3
+    },
+    {
+      "name": "accelerator_top.u_post.md_am",
+      "width": 11,
+      "depth": 3
+    },
+    {
+      "name": "accelerator_top.u_post.u_argmax.best",
+      "width": 8,
+      "depth": 4
+    },
+    {
+      "name": "accelerator_top.u_post.u_argmax.idx",
+      "width": 8,
+      "depth": 4
+    }
+  ],
+  "multipliers": [
+    {
+      "scope": "accelerator_top.u_ctrl",
+      "a_width": 16,
+      "b_width": 16,
+      "result_width": 32
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[0].g_col[0].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[0].g_col[1].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[0].g_col[2].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[0].g_col[3].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[1].g_col[0].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[1].g_col[1].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[1].g_col[2].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[1].g_col[3].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[2].g_col[0].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[2].g_col[1].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[2].g_col[2].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[2].g_col[3].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[3].g_col[0].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[3].g_col[1].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[3].g_col[2].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_array.g_row[3].g_col[3].u_pe.u_mac",
+      "a_width": 8,
+      "b_width": 8,
+      "result_width": 16
+    },
+    {
+      "scope": "accelerator_top.u_post",
+      "a_width": 2,
+      "b_width": 11,
+      "result_width": 11
+    },
+    {
+      "scope": "accelerator_top.u_post.g_lane[0].u_quant",
+      "a_width": 32,
+      "b_width": 17,
+      "result_width": 49
+    },
+    {
+      "scope": "accelerator_top.u_post.g_lane[1].u_quant",
+      "a_width": 32,
+      "b_width": 17,
+      "result_width": 49
+    },
+    {
+      "scope": "accelerator_top.u_post.g_lane[2].u_quant",
+      "a_width": 32,
+      "b_width": 17,
+      "result_width": 49
+    },
+    {
+      "scope": "accelerator_top.u_post.g_lane[3].u_quant",
+      "a_width": 32,
+      "b_width": 17,
+      "result_width": 49
+    }
+  ],
+  "module_instances": {
+    "accelerator_top": 1,
+    "reset_controller": 1,
+    "axi_lite_slave": 1,
+    "control_registers": 1,
+    "accelerator_controller": 1,
+    "address_generator": 1,
+    "input_buffer": 1,
+    "sdp_ram": 4,
+    "weight_buffer": 1,
+    "bias_buffer": 1,
+    "output_buffer": 1,
+    "systolic_array": 1,
+    "processing_element": 16,
+    "mac_unit": 16,
+    "accumulator": 16,
+    "sync_fifo": 1,
+    "postprocess_unit": 1,
+    "quantization_unit": 4,
+    "activation_relu": 4,
+    "argmax_unit": 1,
+    "performance_counter": 8
+  },
+  "signals": 806,
+  "processes": 760
+}

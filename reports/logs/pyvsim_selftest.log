@@ -1,0 +1,3 @@
+$ C:\Users\naman\AppData\Local\Python\pythoncore-3.14-64\python.exe -m pyvsim -s semantics_tb C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\tools\pyvsim\selftest\semantics_tb.sv
+TEST_RESULT: PASS semantics
+pyvsim: simulation ended at time 76 (0.01s wall, errors=0, warnings=0)

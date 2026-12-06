@@ -1,0 +1,18 @@
+sequenceDiagram
+  participant H as Host (AXI4-Lite)
+  participant R as control_registers
+  participant C as controller
+  participant D as datapath
+  H->>R: write weights / biases / inputs (memory window)
+  H->>R: write M, K, NB, bases, MULT, SHIFT, ZP, ACT_CFG, LAYER_CFG
+  H->>R: CTRL.START = 1
+  R->>C: start (held until core clock enabled)
+  C->>C: CHECK: validate config (4 cycles)
+  loop every tile (batch tile outer, output tile inner)
+    C->>D: address generator streams K beats
+    D->>D: systolic MACs, bias, requant, activation
+    D->>R: rows written to OFM / IFM, argmax classes
+  end
+  C->>R: done_evt (STATUS.DONE, PERF_* frozen)
+  R-->>H: irq (if CORE_CFG.IRQ_EN)
+  H->>R: read PERF_*, results, write STATUS W1C

@@ -1,0 +1,15 @@
+flowchart TB
+  subgraph TILE["one tile = ROWS neurons x COLS samples x K beats"]
+    direction LR
+    W["weight word k<br/>W[o..o+ROWS-1][k]"] --> SKA["row skew<br/>row i delayed i cycles"]
+    X["activation word k<br/>X[k][b..b+COLS-1]"] --> SKB["column skew<br/>col j delayed j cycles"]
+    SKA --> PEA["PE(i,j): acc += W*X<br/>output-stationary"]
+    SKB --> PEA
+  end
+  PEA -->|"row_valid[i]: one row per cycle"| BADD["+ bias (sat 32b)"]
+  BADD --> RQ["x M0, round, >> shift,<br/>+ zp, sat INT8"]
+  RQ --> AF["ReLU / ReLU-clip / identity"]
+  AF --> DST{"DST_SEL"}
+  DST -->|"0"| OFM["OFM memory"]
+  DST -->|"1"| IFM["IFM memory<br/>(input of next layer)"]
+  AF --> ARG["argmax over neurons<br/>(class index per sample)"] --> OFM

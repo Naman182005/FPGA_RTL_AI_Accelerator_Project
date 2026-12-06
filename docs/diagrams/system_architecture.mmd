@@ -1,0 +1,26 @@
+flowchart TB
+  HOST["Host CPU / testbench<br/>AXI4-Lite master"] -->|"AW/W/B/AR/R"| AXI["axi_lite_slave"]
+  AXI -->|"register bus"| CSR["control_registers<br/>CSRs + memory window"]
+  CSR -->|"cfg_* + start"| CTRL["accelerator_controller<br/>IDLE-CHECK-RUN-DRAIN-DONE"]
+  CSR <-->|"host ports (idle only)"| MEMS
+  subgraph MEMS["On-chip memories (sdp_ram, block RAM)"]
+    IFM["input_buffer<br/>IFM 2048 x 32b"]
+    WGT["weight_buffer<br/>WGT 1024 x 32b"]
+    BIAS["bias_buffer<br/>64 x 32b"]
+    OFM["output_buffer<br/>OFM 256 x 32b"]
+  end
+  CTRL -->|"tile start, bases"| AG["address_generator"]
+  CTRL -->|"tile descriptor"| FIFO["sync_fifo"]
+  AG -->|"w_addr"| WGT
+  AG -->|"i_addr"| IFM
+  WGT -->|"ROWS x INT8"| SA["systolic_array 4x4<br/>16 x processing_element<br/>(mac_unit + accumulator)"]
+  IFM -->|"COLS x INT8"| SA
+  SA -->|"row of COLS x INT32"| PP["postprocess_unit<br/>bias add, quantization_unit,<br/>activation_relu, argmax_unit"]
+  FIFO --> PP
+  BIAS --> PP
+  PP -->|"INT8 results / classes"| OFM
+  PP -->|"hidden layer write-back"| IFM
+  CTRL -->|"done / error"| CSR
+  PC["performance_counter x8"] --> CSR
+  RST["reset_controller"] -.->|"rst_sys / rst_core"| CTRL
+  CSR -->|"irq"| HOST

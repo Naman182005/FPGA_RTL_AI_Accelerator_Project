@@ -1,0 +1,27 @@
+read_verilog -sv -DSYNTHESIS \
+    rtl/mac_unit.sv \
+    rtl/accumulator.sv \
+    rtl/processing_element.sv \
+    rtl/systolic_array.sv \
+    rtl/activation_relu.sv \
+    rtl/quantization_unit.sv \
+    rtl/argmax_unit.sv \
+    rtl/postprocess_unit.sv \
+    rtl/sdp_ram.sv \
+    rtl/input_buffer.sv \
+    rtl/weight_buffer.sv \
+    rtl/bias_buffer.sv \
+    rtl/output_buffer.sv \
+    rtl/address_generator.sv \
+    rtl/sync_fifo.sv \
+    rtl/accelerator_controller.sv \
+    rtl/performance_counter.sv \
+    rtl/reset_controller.sv \
+    rtl/axi_lite_slave.sv \
+    rtl/control_registers.sv \
+    rtl/accelerator_top.sv
+hierarchy -check -top accelerator_top
+synth_xilinx -top accelerator_top -family xc7 -flatten
+tee -o build/yosys/stat_xilinx.txt stat -tech xilinx -width
+check
+write_verilog -noattr build/yosys/accelerator_top_xc7_netlist.v

@@ -1,0 +1,452 @@
+{
+  "init": "zero",
+  "results": [
+    {
+      "name": "integ_4x4_backdoor",
+      "top": "tb_accelerator_top",
+      "status": "PASS",
+      "detail": "TEST_RESULT: PASS tb_accelerator_top",
+      "exit_code": 0,
+      "wall_s": 13.23,
+      "log": "reports/logs/integration/integ_4x4_backdoor.log",
+      "rows": 4,
+      "cols": 4,
+      "n_batch": 64,
+      "batch_index": 0,
+      "defines": [],
+      "perf": {
+        "layer1_pipelined": {
+          "cycles": 8211,
+          "pe_active": 131072,
+          "tiles": 128,
+          "rows": 512,
+          "sat": 0,
+          "clip": 3,
+          "stall": 0,
+          "ce_off": 0
+        },
+        "layer2_pipelined": {
+          "cycles": 1556,
+          "pe_active": 24576,
+          "tiles": 48,
+          "rows": 160,
+          "sat": 0,
+          "clip": 0,
+          "stall": 0,
+          "ce_off": 0
+        },
+        "layer1_serial": {
+          "cycles": 9862,
+          "pe_active": 131072,
+          "tiles": 128,
+          "rows": 512,
+          "sat": 0,
+          "clip": 3,
+          "stall": 1651,
+          "ce_off": 0
+        },
+        "layer2_serial": {
+          "cycles": 2182,
+          "pe_active": 24576,
+          "tiles": 48,
+          "rows": 160,
+          "sat": 0,
+          "clip": 0,
+          "stall": 626,
+          "ce_off": 0
+        },
+        "layer2_random_ce": {
+          "cycles": 1556,
+          "pe_active": 24576,
+          "tiles": 48,
+          "rows": 160,
+          "sat": 0,
+          "clip": 0,
+          "stall": 0,
+          "ce_off": 656
+        }
+      },
+      "accuracy": [
+        [
+          "pipelined",
+          63,
+          64
+        ],
+        [
+          "serial",
+          63,
+          64
+        ],
+        [
+          "random-ce",
+          63,
+          64
+        ],
+        [
+          "after start-while-busy",
+          63,
+          64
+        ],
+        [
+          "after soft reset",
+          63,
+          64
+        ]
+      ],
+      "checks": [
+        [
+          "layer1 hidden activations",
+          2048,
+          0
+        ],
+        [
+          "layer2 logits",
+          640,
+          0
+        ],
+        [
+          "argmax classes",
+          64,
+          0
+        ],
+        [
+          "serial layer1 hidden activations",
+          2048,
+          0
+        ],
+        [
+          "layer2 logits",
+          640,
+          0
+        ],
+        [
+          "argmax classes",
+          64,
+          0
+        ],
+        [
+          "layer2 logits",
+          640,
+          0
+        ],
+        [
+          "argmax classes",
+          64,
+          0
+        ],
+        [
+          "layer2 logits",
+          640,
+          0
+        ],
+        [
+          "argmax classes",
+          64,
+          0
+        ],
+        [
+          "layer2 logits",
+          640,
+          0
+        ],
+        [
+          "argmax classes",
+          64,
+          0
+        ]
+      ],
+      "model_correct_in_batch": 63,
+      "test_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "model_report": {
+        "float_test_accuracy": 0.9583333333333334,
+        "int8_test_accuracy_bit_exact_model": 0.9583333333333334,
+        "int8_vs_float_prediction_agreement": 1.0,
+        "quant": {
+          "s_x": 0.007874015748031496,
+          "s_w1": 0.009019755348179122,
+          "s_w2": 0.010991463142172527,
+          "s_h": 0.039995918029145226,
+          "s_o": 0.13194594329501694,
+          "m1": 59583,
+          "sh1": 25,
+          "m2": 55898,
+          "sh2": 24
+        }
+      }
+    },
+    {
+      "name": "integ_4x4_frontdoor",
+      "top": "tb_accelerator_top",
+      "status": "PASS",
+      "detail": "TEST_RESULT: PASS tb_accelerator_top",
+      "exit_code": 0,
+      "wall_s": 8.22,
+      "log": "reports/logs/integration/integ_4x4_frontdoor.log",
+      "rows": 4,
+      "cols": 4,
+      "n_batch": 32,
+      "batch_index": 1,
+      "defines": [
+        "FRONTDOOR"
+      ],
+      "perf": {
+        "layer1_pipelined": {
+          "cycles": 4115,
+          "pe_active": 65536,
+          "tiles": 64,
+          "rows": 256,
+          "sat": 0,
+          "clip": 2,
+          "stall": 0,
+          "ce_off": 0
+        },
+        "layer2_pipelined": {
+          "cycles": 788,
+          "pe_active": 12288,
+          "tiles": 24,
+          "rows": 80,
+          "sat": 0,
+          "clip": 0,
+          "stall": 0,
+          "ce_off": 0
+        },
+        "layer1_serial": {
+          "cycles": 4934,
+          "pe_active": 65536,
+          "tiles": 64,
+          "rows": 256,
+          "sat": 0,
+          "clip": 2,
+          "stall": 819,
+          "ce_off": 0
+        },
+        "layer2_serial": {
+          "cycles": 1094,
+          "pe_active": 12288,
+          "tiles": 24,
+          "rows": 80,
+          "sat": 0,
+          "clip": 0,
+          "stall": 306,
+          "ce_off": 0
+        },
+        "layer2_random_ce": {
+          "cycles": 788,
+          "pe_active": 12288,
+          "tiles": 24,
+          "rows": 80,
+          "sat": 0,
+          "clip": 0,
+          "stall": 0,
+          "ce_off": 323
+        }
+      },
+      "accuracy": [
+        [
+          "pipelined",
+          32,
+          32
+        ],
+        [
+          "serial",
+          32,
+          32
+        ],
+        [
+          "random-ce",
+          32,
+          32
+        ],
+        [
+          "after start-while-busy",
+          32,
+          32
+        ],
+        [
+          "after soft reset",
+          32,
+          32
+        ]
+      ],
+      "checks": [
+        [
+          "layer1 hidden activations",
+          1024,
+          0
+        ],
+        [
+          "layer2 logits",
+          320,
+          0
+        ],
+        [
+          "argmax classes",
+          32,
+          0
+        ],
+        [
+          "serial layer1 hidden activations",
+          1024,
+          0
+        ],
+        [
+          "layer2 logits",
+          320,
+          0
+        ],
+        [
+          "argmax classes",
+          32,
+          0
+        ],
+        [
+          "layer2 logits",
+          320,
+          0
+        ],
+        [
+          "argmax classes",
+          32,
+          0
+        ],
+        [
+          "layer2 logits",
+          320,
+          0
+        ],
+        [
+          "argmax classes",
+          32,
+          0
+        ],
+        [
+          "layer2 logits",
+          320,
+          0
+        ],
+        [
+          "argmax classes",
+          32,
+          0
+        ]
+      ],
+      "model_correct_in_batch": 32,
+      "test_indices": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "model_report": {
+        "float_test_accuracy": 0.9583333333333334,
+        "int8_test_accuracy_bit_exact_model": 0.9583333333333334,
+        "int8_vs_float_prediction_agreement": 1.0,
+        "quant": {
+          "s_x": 0.007874015748031496,
+          "s_w1": 0.009019755348179122,
+          "s_w2": 0.010991463142172527,
+          "s_h": 0.039995918029145226,
+          "s_o": 0.13194594329501694,
+          "m1": 59583,
+          "sh1": 25,
+          "m2": 55898,
+          "sh2": 24
+        }
+      }
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,8 @@
+C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\control_registers.sv:169: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\control_registers.sv:364: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\control_registers.sv:364: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\quantization_unit.sv:66: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\quantization_unit.sv:66: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\quantization_unit.sv:66: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\quantization_unit.sv:66: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+C:\Projects\FPGA_RTL_AI_Accelerator_v2\FPGA_RTL_AI_Accelerator_Internship_Project\rtl\postprocess_unit.sv:64: sorry: constant selects in always_* processes are not currently supported (all bits will be included).

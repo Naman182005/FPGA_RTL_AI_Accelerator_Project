@@ -1,0 +1,177 @@
+{
+  "mutants": [
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_mac_unit (49072 errors / 65796 checks)",
+      "wall_s": 0.66,
+      "id": "M01",
+      "file": "rtl/mac_unit.sv",
+      "testbench": "tb_mac_unit",
+      "bug": "unsigned instead of signed multiplication"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_accumulator (205 errors / 11775 checks)",
+      "wall_s": 0.33,
+      "id": "M02",
+      "file": "rtl/accumulator.sv",
+      "testbench": "tb_accumulator",
+      "bug": "accumulator wraps instead of saturating"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_activation_relu (562 errors / 6147 checks)",
+      "wall_s": 0.25,
+      "id": "M03",
+      "file": "rtl/activation_relu.sv",
+      "testbench": "tb_activation_relu",
+      "bug": "ReLU ignores the zero point"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_quantization_unit (1206 errors / 6006 checks)",
+      "wall_s": 0.38,
+      "id": "M04",
+      "file": "rtl/quantization_unit.sv",
+      "testbench": "tb_quantization_unit",
+      "bug": "requantisation truncates instead of rounding"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_quantization_unit (2410 errors / 6006 checks)",
+      "wall_s": 0.36,
+      "id": "M05",
+      "file": "rtl/quantization_unit.sv",
+      "testbench": "tb_quantization_unit",
+      "bug": "shift parameter not pipelined with the data (bug fixed in this project)"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_systolic_array (590 errors / 1564 checks)",
+      "wall_s": 1.02,
+      "id": "M06",
+      "file": "rtl/systolic_array.sv",
+      "testbench": "tb_systolic_array",
+      "bug": "wrong activation skew for columns >= 2"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_processing_element (388 errors / 6920 checks)",
+      "wall_s": 0.27,
+      "id": "M07",
+      "file": "rtl/processing_element.sv",
+      "testbench": "tb_processing_element",
+      "bug": "PE forwards the wrong end-of-tile flag"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_address_generator (4440 errors / 10196 checks)",
+      "wall_s": 0.35,
+      "id": "M08",
+      "file": "rtl/address_generator.sv",
+      "testbench": "tb_address_generator",
+      "bug": "activation stride ignored"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_accelerator_controller (759 errors / 226007 checks)",
+      "wall_s": 2.14,
+      "id": "M09",
+      "file": "rtl/accelerator_controller.sv",
+      "testbench": "tb_accelerator_controller",
+      "bug": "SERIAL (baseline) mode does not wait for the pipeline"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_accelerator_controller (49 errors / 222462 checks)",
+      "wall_s": 2.06,
+      "id": "M10",
+      "file": "rtl/accelerator_controller.sv",
+      "testbench": "tb_accelerator_controller",
+      "bug": "argmax slot extension missing (write-port collision hazard)"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_infrastructure (398 errors / 12891 checks)",
+      "wall_s": 0.65,
+      "id": "M11",
+      "file": "rtl/argmax_unit.sv",
+      "testbench": "tb_infrastructure",
+      "bug": "argmax tie picks the highest index"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_infrastructure (552 errors / 12891 checks)",
+      "wall_s": 0.65,
+      "id": "M12",
+      "file": "rtl/performance_counter.sv",
+      "testbench": "tb_infrastructure",
+      "bug": "performance counter wraps instead of saturating"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_infrastructure (1 errors / 12888 checks)",
+      "wall_s": 0.64,
+      "id": "M13",
+      "file": "rtl/reset_controller.sv",
+      "testbench": "tb_infrastructure",
+      "bug": "soft reset pulse too short"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_accelerator_top (13 errors)",
+      "wall_s": 13.01,
+      "id": "M14",
+      "file": "rtl/postprocess_unit.sv",
+      "testbench": "integration",
+      "bug": "every neuron uses the first bias"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_accelerator_top (1 errors)",
+      "wall_s": 12.77,
+      "id": "M15",
+      "file": "rtl/postprocess_unit.sv",
+      "testbench": "integration",
+      "bug": "bias addition wraps instead of saturating"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_accelerator_top (3 errors)",
+      "wall_s": 12.98,
+      "id": "M16",
+      "file": "rtl/axi_lite_slave.sv",
+      "testbench": "integration",
+      "bug": "AXI write response never signals SLVERR"
+    },
+    {
+      "status": "PASS",
+      "killed": true,
+      "tb_result": "TEST_RESULT: FAIL tb_accelerator_top (2 errors)",
+      "wall_s": 13.57,
+      "id": "M17",
+      "file": "rtl/sdp_ram.sv",
+      "testbench": "integration",
+      "bug": "RAM read register ignores the read enable (breaks clock-enable stalls)"
+    }
+  ],
+  "killed": 17,
+  "total": 17,
+  "status": "PASS"
+}

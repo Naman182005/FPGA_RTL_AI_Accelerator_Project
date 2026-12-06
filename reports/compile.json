@@ -1,0 +1,85 @@
+{
+  "results": [
+    {
+      "item": "rtl_lint",
+      "status": "PASS",
+      "detail": "rules L1-L7 on rtl/*.sv"
+    },
+    {
+      "item": "accelerator_top",
+      "status": "PASS",
+      "detail": "pyvsim: lint OK: 21 modules, top=accelerator_top, 806 signals, 760 processes"
+    },
+    {
+      "item": "tb_mac_unit",
+      "status": "PASS",
+      "detail": "pyvsim: lint OK: 22 modules, top=tb_mac_unit, 35 signals, 14 processes"
+    },
+    {
+      "item": "tb_accumulator",
+      "status": "PASS",
+      "detail": "pyvsim: lint OK: 22 modules, top=tb_accumulator, 59 signals, 16 processes"
+    },
+    {
+      "item": "tb_processing_element",
+      "status": "PASS",
+      "detail": "pyvsim: lint OK: 22 modules, top=tb_processing_element, 44 signals, 14 processes"
+    },
+    {
+      "item": "tb_systolic_array",
+      "status": "PASS",
+      "detail": "pyvsim: lint OK: 22 modules, top=tb_systolic_array, 957 signals, 1050 processes"
+    },
+    {
+      "item": "tb_activation_relu",
+      "status": "PASS",
+      "detail": "pyvsim: lint OK: 22 modules, top=tb_activation_relu, 37 signals, 5 processes"
+    },
+    {
+      "item": "tb_quantization_unit",
+      "status": "PASS",
+      "detail": "pyvsim: lint OK: 22 modules, top=tb_quantization_unit, 46 signals, 13 processes"
+    },
+    {
+      "item": "tb_memory_buffers",
+      "status": "PASS",
+      "detail": "pyvsim: lint OK: 22 modules, top=tb_memory_buffers, 89 signals, 39 processes"
+    },
+    {
+      "item": "tb_address_generator",
+      "status": "PASS",
+      "detail": "pyvsim: lint OK: 22 modules, top=tb_address_generator, 69 signals, 10 processes"
+    },
+    {
+      "item": "tb_accelerator_controller",
+      "status": "PASS",
+      "detail": "pyvsim: lint OK: 22 modules, top=tb_accelerator_controller, 176 signals, 60 processes"
+    },
+    {
+      "item": "tb_infrastructure",
+      "status": "PASS",
+      "detail": "pyvsim: lint OK: 22 modules, top=tb_infrastructure, 81 signals, 23 processes"
+    },
+    {
+      "item": "tb_accelerator_top",
+      "status": "PASS",
+      "detail": "pyvsim: lint OK: 22 modules, top=tb_accelerator_top, 900 signals, 764 processes"
+    },
+    {
+      "item": "tb_activity",
+      "status": "PASS",
+      "detail": "pyvsim: lint OK: 22 modules, top=tb_activity, 404 signals, 440 processes"
+    },
+    {
+      "item": "iverilog",
+      "status": "PASS",
+      "detail": "log: reports/logs/compile_iverilog.log"
+    },
+    {
+      "item": "verilator",
+      "status": "NOT AVAILABLE",
+      "detail": "tool not installed"
+    }
+  ],
+  "status": "PASS"
+}

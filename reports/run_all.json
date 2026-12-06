@@ -1,0 +1,114 @@
+{
+  "host": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.7",
+    "time": "2026-12-06 13:22:34 India Standard Time"
+  },
+  "stages": [
+    {
+      "stage": "environment",
+      "description": "Check dependencies + project structure",
+      "status": "PASS",
+      "wall_s": 3.0
+    },
+    {
+      "stage": "model",
+      "description": "Train / quantise model, export vectors",
+      "status": "FAIL",
+      "wall_s": 1.8
+    },
+    {
+      "stage": "compile",
+      "description": "Lint + compile RTL and testbenches",
+      "status": "PASS",
+      "wall_s": 3.3
+    },
+    {
+      "stage": "unit_tests",
+      "description": "Unit testbenches (10)",
+      "status": "PASS",
+      "wall_s": 6.3
+    },
+    {
+      "stage": "unit_tests_random_init",
+      "description": "Unit testbenches, random initial state",
+      "status": "PASS",
+      "wall_s": 6.6
+    },
+    {
+      "stage": "integration_tests",
+      "description": "Integration tests (accelerator_top)",
+      "status": "PASS",
+      "wall_s": 24.8
+    },
+    {
+      "stage": "integration_random_init",
+      "description": "Integration tests, random initial state",
+      "status": "PASS",
+      "wall_s": 27.3
+    },
+    {
+      "stage": "mutation_tests",
+      "description": "Mutation tests (bug-detection check)",
+      "status": "PASS",
+      "wall_s": 62.5
+    },
+    {
+      "stage": "inference",
+      "description": "End-to-end inference, 360 images vs Python",
+      "status": "PASS",
+      "wall_s": 80.6
+    },
+    {
+      "stage": "performance",
+      "description": "Performance sweep (baseline vs optimised)",
+      "status": "PASS",
+      "wall_s": 70.7
+    },
+    {
+      "stage": "power_proxy",
+      "description": "Switching-activity experiment",
+      "status": "PASS",
+      "wall_s": 3.9
+    },
+    {
+      "stage": "synthesis",
+      "description": "Synthesis tools if present + RTL inventory",
+      "status": "PASS",
+      "wall_s": 1.5
+    },
+    {
+      "stage": "reports",
+      "description": "Generate figures + results summary",
+      "status": "PASS",
+      "wall_s": 1.6
+    }
+  ],
+  "optional": [
+    {
+      "item": "synthesis: yosys",
+      "status": "NOT AVAILABLE"
+    },
+    {
+      "item": "synthesis: vivado",
+      "status": "NOT AVAILABLE"
+    },
+    {
+      "item": "synthesis: quartus",
+      "status": "NOT AVAILABLE"
+    },
+    {
+      "item": "simulator: iverilog",
+      "status": "available"
+    },
+    {
+      "item": "simulator: verilator",
+      "status": "NOT AVAILABLE"
+    },
+    {
+      "item": "physical FPGA board / measured power",
+      "status": "NOT AVAILABLE"
+    }
+  ],
+  "status": "FAIL"
+}
