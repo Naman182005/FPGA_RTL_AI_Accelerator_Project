@@ -16,7 +16,7 @@ def quant_vectors(n, seed):
             acc = special_acc[i % len(special_acc)]
         else:
             mag = rng.randint(0, 32)
-            acc = int(rng.randint(-(1 << mag), (1 << mag) + 1))
+            acc = int(rng.randint(-(1 << mag), (1 << mag) + 1, dtype=np.int64))
             acc = max(qm.AMIN, min(qm.AMAX, acc))
         mult = int(rng.choice([0, 1, 65535, 32768, int(rng.randint(0, 65536))]))
         shift = int(rng.choice([0, 1, 8, 16, 24, 31, 40, 47, int(rng.randint(0, 48))]))

@@ -24,7 +24,7 @@
       "mismatches": 0,
       "cycles_both_layers": 9159,
       "log": "reports/logs/integration/infer_b0.log",
-      "wall_s": 11.97
+      "wall_s": 11.82
     },
     {
       "batch": 1,
@@ -37,7 +37,7 @@
       "mismatches": 0,
       "cycles_both_layers": 9159,
       "log": "reports/logs/integration/infer_b1.log",
-      "wall_s": 11.96
+      "wall_s": 11.72
     },
     {
       "batch": 2,
@@ -50,7 +50,7 @@
       "mismatches": 0,
       "cycles_both_layers": 9159,
       "log": "reports/logs/integration/infer_b2.log",
-      "wall_s": 11.93
+      "wall_s": 11.68
     },
     {
       "batch": 3,
@@ -63,7 +63,7 @@
       "mismatches": 0,
       "cycles_both_layers": 9159,
       "log": "reports/logs/integration/infer_b3.log",
-      "wall_s": 11.88
+      "wall_s": 11.78
     },
     {
       "batch": 4,
@@ -76,7 +76,7 @@
       "mismatches": 0,
       "cycles_both_layers": 9159,
       "log": "reports/logs/integration/infer_b4.log",
-      "wall_s": 11.92
+      "wall_s": 11.78
     },
     {
       "batch": 5,
@@ -89,7 +89,7 @@
       "mismatches": 0,
       "cycles_both_layers": 9159,
       "log": "reports/logs/integration/infer_b5.log",
-      "wall_s": 11.89
+      "wall_s": 11.65
     }
   ],
   "status": "PASS"

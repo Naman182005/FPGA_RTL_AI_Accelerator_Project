@@ -8,7 +8,7 @@
       "status": "PASS",
       "detail": "TEST_RESULT: PASS tb_mac_unit (65796 checks)",
       "exit_code": 0,
-      "wall_s": 0.71,
+      "wall_s": 0.67,
       "log": "reports/logs/tb_mac_unit.log",
       "covers": "exhaustive 8x8 signed products, operand isolation"
     },
@@ -18,7 +18,7 @@
       "status": "PASS",
       "detail": "TEST_RESULT: PASS tb_accumulator (11775 checks)",
       "exit_code": 0,
-      "wall_s": 0.34,
+      "wall_s": 0.32,
       "log": "reports/logs/tb_accumulator.log",
       "covers": "signed accumulation, overflow saturation, first/last, ce, reset"
     },
@@ -28,7 +28,7 @@
       "status": "PASS",
       "detail": "TEST_RESULT: PASS tb_processing_element (6920 checks)",
       "exit_code": 0,
-      "wall_s": 0.28,
+      "wall_s": 0.26,
       "log": "reports/logs/tb_processing_element.log",
       "covers": "PE forwarding, latency, back-to-back dot products, ce"
     },
@@ -38,7 +38,7 @@
       "status": "PASS",
       "detail": "TEST_RESULT: PASS tb_systolic_array (1564 checks)",
       "exit_code": 0,
-      "wall_s": 1.13,
+      "wall_s": 1.01,
       "log": "reports/logs/tb_systolic_array.log",
       "covers": "4x4 / 2x3 / 17-bit-acc arrays vs reference matmul, back-to-back tiles, saturation"
     },
@@ -48,7 +48,7 @@
       "status": "PASS",
       "detail": "TEST_RESULT: PASS tb_activation_relu (6147 checks)",
       "exit_code": 0,
-      "wall_s": 0.25,
+      "wall_s": 0.24,
       "log": "reports/logs/tb_activation_relu.log",
       "covers": "identity / ReLU / ReLU-clip over all inputs, zero points"
     },
@@ -58,7 +58,7 @@
       "status": "PASS",
       "detail": "TEST_RESULT: PASS tb_quantization_unit (6006 checks)",
       "exit_code": 0,
-      "wall_s": 0.39,
+      "wall_s": 0.4,
       "log": "reports/logs/tb_quantization_unit.log",
       "covers": "3000 Python bit-exact requant vectors, 2-cycle latency, ce bubbles"
     },
@@ -68,7 +68,7 @@
       "status": "PASS",
       "detail": "TEST_RESULT: PASS tb_memory_buffers (817 checks)",
       "exit_code": 0,
-      "wall_s": 0.24,
+      "wall_s": 0.25,
       "log": "reports/logs/tb_memory_buffers.log",
       "covers": "IFM/WGT/BIAS/OFM read/write, lanes, ownership switch, init files"
     },
@@ -88,7 +88,7 @@
       "status": "PASS",
       "detail": "TEST_RESULT: PASS tb_accelerator_controller (222594 checks)",
       "exit_code": 0,
-      "wall_s": 2.08,
+      "wall_s": 2.17,
       "log": "reports/logs/tb_accelerator_controller.log",
       "covers": "FSM transitions, tile order, serial mode, 13 invalid configs, start-busy"
     },
@@ -98,7 +98,7 @@
       "status": "PASS",
       "detail": "TEST_RESULT: PASS tb_infrastructure (12891 checks)",
       "exit_code": 0,
-      "wall_s": 0.68,
+      "wall_s": 0.65,
       "log": "reports/logs/tb_infrastructure.log",
       "covers": "reset controller, perf counter saturation, FIFO vs model, argmax ties"
     }

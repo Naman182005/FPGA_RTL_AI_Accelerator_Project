@@ -48,4 +48,4 @@ CHECK argmax classes: 60 values compared, 0 mismatches
 ACCURACY after soft reset: 55 / 60 images classified correctly by the RTL
 CHECK T12 bias-add saturation: +2^31 and -2^31 clamp correctly (8 values)
 TEST_RESULT: PASS tb_accelerator_top
-pyvsim: simulation ended at time 641206 (11.79s wall, errors=0, warnings=0)
+pyvsim: simulation ended at time 641206 (11.55s wall, errors=0, warnings=0)

@@ -2,20 +2,20 @@
   "host": {
     "platform": "Windows-11-10.0.26300-SP0",
     "python": "3.14.7",
-    "time": "2026-12-06 13:22:34 India Standard Time"
+    "time": "2026-12-06 15:27:44 India Standard Time"
   },
   "stages": [
     {
       "stage": "environment",
       "description": "Check dependencies + project structure",
       "status": "PASS",
-      "wall_s": 3.0
+      "wall_s": 2.1
     },
     {
       "stage": "model",
       "description": "Train / quantise model, export vectors",
-      "status": "FAIL",
-      "wall_s": 1.8
+      "status": "PASS",
+      "wall_s": 2.0
     },
     {
       "stage": "compile",
@@ -33,43 +33,43 @@
       "stage": "unit_tests_random_init",
       "description": "Unit testbenches, random initial state",
       "status": "PASS",
-      "wall_s": 6.6
+      "wall_s": 6.4
     },
     {
       "stage": "integration_tests",
       "description": "Integration tests (accelerator_top)",
       "status": "PASS",
-      "wall_s": 24.8
+      "wall_s": 23.8
     },
     {
       "stage": "integration_random_init",
       "description": "Integration tests, random initial state",
       "status": "PASS",
-      "wall_s": 27.3
+      "wall_s": 23.8
     },
     {
       "stage": "mutation_tests",
       "description": "Mutation tests (bug-detection check)",
       "status": "PASS",
-      "wall_s": 62.5
+      "wall_s": 60.9
     },
     {
       "stage": "inference",
       "description": "End-to-end inference, 360 images vs Python",
       "status": "PASS",
-      "wall_s": 80.6
+      "wall_s": 80.0
     },
     {
       "stage": "performance",
       "description": "Performance sweep (baseline vs optimised)",
       "status": "PASS",
-      "wall_s": 70.7
+      "wall_s": 71.6
     },
     {
       "stage": "power_proxy",
       "description": "Switching-activity experiment",
       "status": "PASS",
-      "wall_s": 3.9
+      "wall_s": 4.0
     },
     {
       "stage": "synthesis",
@@ -110,5 +110,5 @@
       "status": "NOT AVAILABLE"
     }
   ],
-  "status": "FAIL"
+  "status": "PASS"
 }

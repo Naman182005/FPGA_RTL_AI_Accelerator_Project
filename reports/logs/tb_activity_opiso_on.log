@@ -4,4 +4,4 @@ PHASE sparse start 7826
 PHASE end 23226
 CHECKSUM 1d76a191 rows=384 opiso=1
 TEST_RESULT: PASS tb_activity (2 checks)
-pyvsim: simulation ended at time 23226 (1.08s wall, errors=0, warnings=0)
+pyvsim: simulation ended at time 23226 (1.14s wall, errors=0, warnings=0)
