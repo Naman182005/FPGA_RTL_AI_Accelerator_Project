@@ -83,3 +83,80 @@ build/          scratch outputs (regenerated, not needed in version control)
 ## Documentation
 
 [Project overview](docs/PROJECT_OVERVIEW.md) · [System architecture & register map](docs/SYSTEM_ARCHITECTURE.md) · [RTL design](docs/RTL_DESIGN.md) · [Verification plan](docs/VERIFICATION_PLAN.md) · [Verification results](docs/VERIFICATION_RESULTS.md) · [Synthesis report](docs/SYNTHESIS_REPORT.md) · [Performance analysis](docs/PERFORMANCE_ANALYSIS.md) · [Power analysis](docs/POWER_ANALYSIS.md) · [User guide](docs/USER_GUIDE.md) · [Internship report](docs/INTERNSHIP_PROJECT_REPORT.md) · [Interview questions](docs/INTERVIEW_QUESTIONS.md) · [Known limitations](docs/KNOWN_LIMITATIONS.md) · [Development log](DEVELOPMENT_LOG.md) · [Completion checklist](PROJECT_COMPLETION_CHECKLIST.md)
+
+## System Architecture & Control Flow Diagrams
+
+### Top-Level Hardware Architecture
+![System Architecture](docs/diagrams/system_architecture.png)
+
+### Systolic Array & Post-Processing Dataflow
+![Hardware Dataflow](docs/diagrams/dataflow.png)
+
+### Accelerator Controller FSM (`IDLE ? CHECK ? RUN ? DRAIN ? DONE`)
+![Controller FSM](docs/diagrams/controller_fsm.png)
+
+### AXI4-Lite Host-to-Core Transaction Sequence
+![Control Flow Sequence](docs/diagrams/control_flow.png)
+
+### RTL Module Hierarchy (21 Synthesizable SystemVerilog Modules)
+![RTL Module Hierarchy](docs/diagrams/module_hierarchy.png)
+
+## System Architecture & Execution Diagrams
+
+### Top-Level System Architecture
+![System Architecture](docs/diagrams/system_architecture.png)
+
+### RTL Module Hierarchy
+![Module Hierarchy](docs/diagrams/module_hierarchy.png)
+
+### Systolic Array Dataflow
+![Dataflow](docs/diagrams/dataflow.png)
+
+### Control Flow & Controller FSM
+![Control Flow](docs/diagrams/control_flow.png)
+![Controller FSM](docs/diagrams/controller_fsm.png)
+
+---
+
+## Simulation Waveforms, Performance & Power Results
+
+### Systolic Array Simulation Waveform
+![Systolic Array Waveform](docs/figures/waveform_systolic_array.png)
+
+### Throughput & Utilization Benchmarks
+| Cycles per Image | MACs per Cycle | Utilization vs. Batch Size |
+| :---: | :---: | :---: |
+| ![Cycles per Image](docs/figures/perf_cycles_per_image.png) | ![MAC per Cycle](docs/figures/perf_mac_per_cycle.png) | ![Utilisation vs Batch](docs/figures/perf_utilisation_vs_batch.png) |
+
+### Operand Isolation Power Toggle Activity
+![Power Toggle Activity](docs/figures/power_toggle_activity.png)
+
+## System Architecture & Execution Diagrams
+
+### Top-Level System Architecture
+![System Architecture](docs/diagrams/system_architecture.png)
+
+### RTL Module Hierarchy
+![Module Hierarchy](docs/diagrams/module_hierarchy.png)
+
+### Systolic Array Dataflow
+![Dataflow](docs/diagrams/dataflow.png)
+
+### Control Flow & Controller FSM
+![Control Flow](docs/diagrams/control_flow.png)
+![Controller FSM](docs/diagrams/controller_fsm.png)
+
+---
+
+## Simulation Waveforms, Performance & Power Results
+
+### Systolic Array Simulation Waveform
+![Systolic Array Waveform](docs/figures/waveform_systolic_array.png)
+
+### Throughput & Utilization Benchmarks
+| Cycles per Image | MACs per Cycle | Utilization vs. Batch Size |
+| :---: | :---: | :---: |
+| ![Cycles per Image](docs/figures/perf_cycles_per_image.png) | ![MAC per Cycle](docs/figures/perf_mac_per_cycle.png) | ![Utilisation vs Batch](docs/figures/perf_utilisation_vs_batch.png) |
+
+### Operand Isolation Power Toggle Activity
+![Power Toggle Activity](docs/figures/power_toggle_activity.png)
