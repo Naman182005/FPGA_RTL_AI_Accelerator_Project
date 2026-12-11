@@ -100,3 +100,33 @@ build/          scratch outputs (regenerated, not needed in version control)
 
 ### RTL Module Hierarchy (21 Synthesizable SystemVerilog Modules)
 ![RTL Module Hierarchy](docs/diagrams/module_hierarchy.png)
+
+## System Architecture & Execution Diagrams
+
+### Top-Level System Architecture
+![System Architecture](docs/diagrams/system_architecture.png)
+
+### RTL Module Hierarchy
+![Module Hierarchy](docs/diagrams/module_hierarchy.png)
+
+### Systolic Array Dataflow
+![Dataflow](docs/diagrams/dataflow.png)
+
+### Control Flow & Controller FSM
+![Control Flow](docs/diagrams/control_flow.png)
+![Controller FSM](docs/diagrams/controller_fsm.png)
+
+---
+
+## Simulation Waveforms, Performance & Power Results
+
+### Systolic Array Simulation Waveform
+![Systolic Array Waveform](docs/figures/waveform_systolic_array.png)
+
+### Throughput & Utilization Benchmarks
+| Cycles per Image | MACs per Cycle | Utilization vs. Batch Size |
+| :---: | :---: | :---: |
+| ![Cycles per Image](docs/figures/perf_cycles_per_image.png) | ![MAC per Cycle](docs/figures/perf_mac_per_cycle.png) | ![Utilisation vs Batch](docs/figures/perf_utilisation_vs_batch.png) |
+
+### Operand Isolation Power Toggle Activity
+![Power Toggle Activity](docs/figures/power_toggle_activity.png)
